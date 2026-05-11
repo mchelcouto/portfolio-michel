@@ -1,0 +1,265 @@
+<!-- 
+    Projeto: Portfólio Pessoal - Fundamentos da Programação Web
+    Estrutura Single Page Website
+    Desenvolvido somente com HTML5, CSS3 e JavaScript puro
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsividade mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da página -->
+    <title>Portfólio Pessoal</title>
+
+    <!-- Arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- CABEÇALHO / MENU -->
+    <!-- ========================= -->
+
+    <header class="header">
+
+        <div class="logo">
+            <h1>Meu Portfólio</h1>
+        </div>
+
+        <!-- Botão menu mobile -->
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <!-- Navegação principal -->
+        <nav class="nav" id="navMenu">
+
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- SEÇÃO PRINCIPAL -->
+    <!-- ========================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Olá, eu sou Michel</h2>
+
+            <p>
+                Estudante e desenvolvedor em formação apaixonado por tecnologia,
+                física, matemática e criação de projetos modernos.
+            </p>
+
+            <a href="#portfolio" class="btn">
+                Ver Projetos
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- SOBRE MIM -->
+    <!-- ========================= -->
+
+    <section id="sobre" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Sobre Mim</h2>
+
+            <div class="card">
+
+                <p>
+                    Meu nome é Michel e atualmente estudo desenvolvimento web, prototipagem para experimentos científicos.
+                    Tenho interesse em tecnologia, programação, física, matemática e criação de projetos.
+                </p>
+
+                <p>
+                    Nos meus momentos livres gosto de jogar, estudar novas
+                    tecnologias e desenvolver pequenos projetos para praticar.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FORMAÇÃO -->
+    <!-- ========================= -->
+
+    <section id="formacao" class="section section-alt">
+
+        <div class="container">
+
+            <h2 class="section-title">Formação</h2>
+
+            <div class="card">
+
+                <h3>Formação Acadêmica</h3>
+
+                <p>
+                    Curso Superior em andamento na área de tecnologia.
+                </p>
+
+                <h3>Cursos Complementares</h3>
+
+                <ul>
+                    <li>HTML5 e CSS3</li>
+                    <li>JavaScript Básico</li>
+                    <li>Lógica de Programação</li>
+                    <li>Git e GitHub</li>
+                </ul>
+
+                <h3>Idiomas</h3>
+
+                <p>
+                    Português: Nativo<br>
+                    Inglês: Intermediário
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PORTFÓLIO -->
+    <!-- ========================= -->
+
+    <section id="portfolio" class="section">
+
+        <div class="container">
+
+            <h2 class="section-title">Portfólio</h2>
+
+            <div class="portfolio-grid">
+
+                <!-- Projeto 1 -->
+                <div class="project-card">
+
+                    <h3>Projeto Web</h3>
+
+                    <p>
+                        Página desenvolvida utilizando HTML, CSS e JavaScript.
+                    </p>
+
+                    <a href="#" target="_blank">
+                        Visualizar Projeto
+                    </a>
+
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="project-card">
+
+                    <h3>Landing Page</h3>
+
+                    <p>
+                        Interface responsiva com foco em experiência do usuário.
+                    </p>
+
+                    <a href="#" target="_blank">
+                        Visualizar Projeto
+                    </a>
+
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="project-card">
+
+                    <h3>Site Responsivo</h3>
+
+                    <p>
+                        Projeto adaptado para desktop, tablet e smartphone.
+                    </p>
+
+                    <a href="#" target="_blank">
+                        Visualizar Projeto
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CONTATO -->
+    <!-- ========================= -->
+
+    <section id="contato" class="section section-alt">
+
+        <div class="container">
+
+            <h2 class="section-title">Contato</h2>
+
+            <!-- Formulário obrigatório -->
+            <form id="contactForm" class="contact-form">
+
+                <input 
+                    type="text" 
+                    id="nome" 
+                    placeholder="Digite seu nome"
+                >
+
+                <input 
+                    type="email" 
+                    id="email" 
+                    placeholder="Digite seu e-mail"
+                >
+
+                <textarea 
+                    id="mensagem" 
+                    placeholder="Digite sua mensagem"
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Enviar Mensagem
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- RODAPÉ -->
+    <!-- ========================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 - Desenvolvido por Michel
+        </p>
+
+    </footer>
+
+    <!-- Arquivo JavaScript externo -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
